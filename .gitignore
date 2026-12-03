@@ -99,15 +99,15 @@ crashlytics-build.properties
 # By default, Addressables content builds will generate addressables_content_state.bin
 # files in platform-specific subfolders, for example:
 # /Assets/AddressableAssetsData/OSX/addressables_content_state.bin
-/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin
-/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin.meta
-/[Aa]ssets/AddressableAssetsData/link.xml
-/[Aa]ssets/AddressableAssetsData/link.xml.meta
-/[Aa]ssets/Addressables_Temp/
-/[Aa]ssets/Addressables_Temp.meta
-/[Aa]ssets/StreamingAssets/aa/
-/[Aa]ssets/StreamingAssets/aa.meta
-/ServerData/
+[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin
+[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin.meta
+[Aa]ssets/AddressableAssetsData/link.xml
+[Aa]ssets/AddressableAssetsData/link.xml.meta
+[Aa]ssets/Addressables_Temp/
+[Aa]ssets/Addressables_Temp.meta
+[Aa]ssets/StreamingAssets/aa/
+[Aa]ssets/StreamingAssets/aa.meta
+ServerData/
 
 # EDM4U generated files
 /[Aa]ssets/GeneratedLocalRepo/
