@@ -2,13 +2,19 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class GameControl : MonoBehaviour
 {
     //Creating the variables i need for this script 
-    public static GameControl instance;
     public GameObject gameOverText;
     public bool gameOver = false;
+
+    public static GameControl instance;
+
+    public float scrollSpeed = -1.5f;
+    private float  score = 0;
+    public Text scoreText;
 
     // Use this for initalization
     void Awake ()
@@ -33,6 +39,15 @@ public class GameControl : MonoBehaviour
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene ().buildIndex);
         }
+    }
+    public void BirdScored()
+    {
+        //check if the game is over, if so, return and do not allow any further scoring
+        if (gameOver)
+            return;
+        //if the game is not over, add 1 to the score
+        score++;
+        scoreText.text = "Score: " + score.ToString();
     }
 
     public void BirdDied()
