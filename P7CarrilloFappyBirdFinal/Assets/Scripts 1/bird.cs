@@ -13,13 +13,13 @@ public class bird : MonoBehaviour
     public AudioClip flap;
     public AudioClip die;
 
-    AuidoSource auidoSource;
+    AudioSource auidoSource;
 
     // Start is called before the first frame update
     void Start()
     {
         rb2d = GetComponent<Rigidbody2D>();
-        anim = GetComponent<Animator>(); GetComponet<AuidoSource>();
+        anim = GetComponent<Animator>(); GetComponent<AudioSource>();
         auidoSource = GetComponent<AudioSource>();
     }
 
@@ -51,7 +51,7 @@ public class bird : MonoBehaviour
     }
 
 
-    public void PlaySounf(AudioClip clip)
+    public void PlaySound(AudioClip clip)
     {
         auidoSource.PlayOneShot(clip);
     }

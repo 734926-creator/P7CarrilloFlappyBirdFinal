@@ -271,8 +271,9 @@ GameObject:
   - component: {fileID: 5615807224635215729}
   - component: {fileID: 3345749832977887908}
   - component: {fileID: 3059918851470122499}
+  - component: {fileID: 4176278631039857975}
+  - component: {fileID: 7082342263607761723}
   - component: {fileID: 7690968203795278900}
-  - component: {fileID: 2625626988554768030}
   m_Layer: 0
   m_Name: Columns
   m_TagString: Untagged
@@ -369,6 +370,35 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.6073751, y: 3.7331886}
   m_EdgeRadius: 0
+--- !u!114 &4176278631039857975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8034384965252425529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06da6b9c75e5b294badb249f7692feab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7082342263607761723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8034384965252425529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 961cd3012fc4ff949b1cfe8aaaedb8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  columnPoolSize: 5
+  columnPrefab: {fileID: 8034384965252425529}
+  spawnRate: 4
+  columnMin: -1
+  columnMax: 6.9
 --- !u!114 &7690968203795278900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -379,17 +409,5 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1898056fe3c248543bb75fdfb31554e5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &2625626988554768030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8034384965252425529}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06da6b9c75e5b294badb249f7692feab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
